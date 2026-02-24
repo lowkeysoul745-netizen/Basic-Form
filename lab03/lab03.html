@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <style>
+        header{
+            text-align: center;
+            padding: 20px 40px;     
+            border-width: 20px;
+            border-radius: 8px;
+            background-color: #C5D89D;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color : #F6F0D7;
+
+        }
+        form {
+            width: 350px;
+            background-color: #D8E983;
+            padding: 20px;
+            margin-top: 50px;
+            margin-left: auto;
+            margin-right: auto;
+            border: 8px;
+
+        }
+        label{
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+        input{
+            width: 100%;
+            padding: 6px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        input[type = "range"]{
+            width: 100%;
+        }
+        button {
+            margin-top: 20px;
+            padding: 8px;
+            width: 100%;
+            background-color: #d5f3d8;
+            color: black;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color:    #9CAB84 ;
+        }
+        .radio-label {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-bottom: 10px;
+        }
+
+    </style>
+</head>
+</head>
+<body>
+    <header>
+        <h2>Newsletter Registration Form</h2>
+    </header>
+    <form action="/submit.html">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="DOB">DOB</label>
+        <input type="date" id="DOB" name="DOB" required>
+
+        <label for="age">Age</label>
+        <input type="text" id="Age" name="Age" >
+        <div class="gender-group">
+            <p><b>Gender:</b></p>
+
+            <label class="radio-label">
+                <span>  Male  </span>
+                <input type="radio" name="gender" value="male"> 
+            </label>
+
+            <label class="radio-label"><span>   Female</span>
+                <input type="radio" name="gender" value="female"> 
+            </label>
+        </div>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required >
+
+        <button type="submit">Confirm</button>
+    </form>
+
+
+</body>
+</html>
